@@ -43,6 +43,8 @@ A CLI coding agent is an AI-powered tool that runs in your terminal and can auto
 
 Forkable, extensible, and community-driven. Sorted by GitHub stars. Provider tags `[Company]` indicate the backing organization.
 
+- **[Watchman](https://github.com/incordai/Watchman)** `⭐ ` — Local-first AI engineering workspace with persistent project memory, cross-provider agent orchestration, coding guards, independent auditing and automated verification.
+
 - **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** `⭐ 267k` — Nous Research's self-improving CLI agent with persistent memory, automated skill creation, sandboxed code execution via Unix socket RPC, and multi-platform reach (Telegram/Slack/Discord/WhatsApp); supports 300+ models across multiple providers.
 
 - **[OpenCode](https://github.com/anomalyco/opencode)** `⭐ 230k` — Terminal-native coding agent with 75+ provider support, LSP integration, and privacy-first design (formerly opencode-ai; now at opencode.ai).
